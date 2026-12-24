@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by scripts/release.sh; installed copies of LiteFast read this to find updates. -->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>LiteFast</title>
+    <item>
+      <title>Version 1.2.0</title>
+      <pubDate>Thu, 24 Dec 2026 08:32:02 +0000</pubDate>
+      <sparkle:version>1.2.0</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>LiteFast now updates itself: it tells you when a new version is out and installs it for you</li><li>To check at any time, choose LiteFast &gt; Check for Updates…</li></ul>]]></description>
+      <enclosure url="https://github.com/aaron-northsouth/LiteFast-releases/releases/download/v1.2.0/LiteFast.zip" length="36685947" type="application/octet-stream" sparkle:edSignature="MuTwL2MHJa2Pcm/KByGZVkrxvX8Vw3ouIofzqoJyhxsoLcMjamXJYe/97Zig9OwAoTAOhGXF/1YbOePwbQONAw=="/>
+    </item>
+  </channel>
+</rss>
