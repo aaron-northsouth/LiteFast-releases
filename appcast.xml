@@ -4,13 +4,13 @@
   <channel>
     <title>LiteFast</title>
     <item>
-      <title>Version 1.2.0</title>
-      <pubDate>Thu, 24 Dec 2026 08:32:02 +0000</pubDate>
-      <sparkle:version>1.2.0</sparkle:version>
-      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <title>Version 1.3.0</title>
+      <pubDate>Thu, 24 Dec 2026 09:55:34 +0000</pubDate>
+      <sparkle:version>1.3.0</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>LiteFast now updates itself: it tells you when a new version is out and installs it for you</li><li>To check at any time, choose LiteFast &gt; Check for Updates…</li></ul>]]></description>
-      <enclosure url="https://github.com/aaron-northsouth/LiteFast-releases/releases/download/v1.2.0/LiteFast.zip" length="36685947" type="application/octet-stream" sparkle:edSignature="MuTwL2MHJa2Pcm/KByGZVkrxvX8Vw3ouIofzqoJyhxsoLcMjamXJYe/97Zig9OwAoTAOhGXF/1YbOePwbQONAw=="/>
+      <description><![CDATA[<ul><li>Histogram with a clipping warning: see how much of a photo is blown out or solid black, and press J to paint those areas on the photo</li><li>Crop, straighten and rotate, for one photo or all the selected ones (Adjust tab, or C to crop)</li><li>Camera Clocks (Export tab): correct a camera whose clock was wrong, so capture times line up across cameras in exported photos</li><li>Sort the photo list by capture time</li></ul>]]></description>
+      <enclosure url="https://github.com/aaron-northsouth/LiteFast-releases/releases/download/v1.3.0/LiteFast.zip" length="37031747" type="application/octet-stream" sparkle:edSignature="yqFuU65Ot913UPzOTobBlBhFUPio/cz0NWYbz6z5doaoxDVzXBANH2jrPk7xr2ukSunCTDEap0OWnTAioUttAA=="/>
     </item>
   </channel>
 </rss>
