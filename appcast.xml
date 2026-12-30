@@ -4,17 +4,18 @@
   <channel>
     <title>LiteFast</title>
     <item>
-      <title>Version 1.5.0</title>
-      <pubDate>Wed, 30 Dec 2026 10:28:14 +0000</pubDate>
-      <sparkle:version>1.5.0</sparkle:version>
-      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+      <title>Version 1.5.1</title>
+      <pubDate>Wed, 30 Dec 2026 10:41:42 +0000</pubDate>
+      <sparkle:version>1.5.1</sparkle:version>
+      <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<style>h3 { margin: 1em 0 0.4em } section:first-of-type h3 { margin-top: 0 } .sparkle-installed-version, .sparkle-installed-version ~ section { display: none }</style>
+<section data-sparkle-version="1.5.1"><h3>Version 1.5.1</h3><ul><li>A photographer's folder with photos but no card folders now counts as their one card, so it can be tracked and sent from the event overview</li><li>Ingesting a second card for them moves the photos already there into Card 1, with their edits, and puts the new ones into Card 2</li><li>Photos lying beside card folders can be moved into a new card with one click in the overview</li><li>Fixed: ingesting onto exFAT drives failed</li><li>The event overview opens large events several times faster, and follows folders added or renamed in Finder</li></ul></section>
 <section data-sparkle-version="1.5.0"><h3>Version 1.5.0</h3><ul><li>New EVENTS area: set up an event and its photographers beforehand, and LiteFast makes a folder for each one</li><li>Ingest into an event: choose whose card it is and the photos go into Card 1, Card 2 and so on in that photographer&apos;s folder</li><li>The event overview shows how many photos on each card are exported and uploaded, and sends cards to the server from there</li><li>Folders show whether they are uploaded, in the sidebar and in the event overview</li><li>Mark folders as Uploading or Uploaded by hand when you send them with another app: click the circle beside a card, or right-click a folder in the sidebar</li></ul></section>
 <section data-sparkle-version="1.4.0"><h3>Version 1.4.0</h3><ul><li>Camera Clocks can now set a camera from a photo of a clock: photograph a phone showing the exact time with seconds (time.is works well), select that photo, open Camera Clocks, check the time it read against the close-up, and press Set Camera by This Clock</li><li>It reads the date too when the photo shows one, so a camera whose date was never set can be put right</li><li>If no clock can be read in the photo, you can type the time it shows instead</li></ul></section>
 <section data-sparkle-version="1.3.0"><h3>Version 1.3.0</h3><ul><li>Histogram with a clipping warning: see how much of a photo is blown out or solid black, and press J to paint those areas on the photo</li><li>Crop, straighten and rotate, for one photo or all the selected ones (Adjust tab, or C to crop)</li><li>Camera Clocks (Export tab): correct a camera whose clock was wrong, so capture times line up across cameras in exported photos</li><li>Sort the photo list by capture time</li></ul></section>
 <section data-sparkle-version="1.2.0"><h3>Version 1.2.0</h3><ul><li>LiteFast now updates itself: it tells you when a new version is out and installs it for you</li><li>To check at any time, choose LiteFast &gt; Check for Updates…</li></ul></section>]]></description>
-      <enclosure url="https://github.com/aaron-northsouth/LiteFast-releases/releases/download/v1.5.0/LiteFast.zip" length="37681319" type="application/octet-stream" sparkle:edSignature="S7vIgqQLxTWr25PSCZEYKVYs8OUleJ3f5rX27BzbfpxrromSKInwhivrVmfCgZiz/z2DeYCfswi6644FyK0rDA=="/>
+      <enclosure url="https://github.com/aaron-northsouth/LiteFast-releases/releases/download/v1.5.1/LiteFast.zip" length="37749299" type="application/octet-stream" sparkle:edSignature="IxRvOLIZtyDSzPEDZ+0mDGPBbFx3XKJxuMtho2a2PKr9KccQybLAweD3yll3r8YH96ZEXycBbFWcD48lnlmzBw=="/>
     </item>
   </channel>
 </rss>
